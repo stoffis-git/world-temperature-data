@@ -1,0 +1,47 @@
+{
+  "name": "world-temperature-data",
+  "version": "0.1.0",
+  "description": "Monthly mean air temperature for 270 cities worldwide (CC-BY-4.0). 12 monthly normals + annual mean, derived from CHELSA v2.1 (1981-2010).",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "world_temperature_data/world-temperature.csv",
+    "README.md",
+    "ATTRIBUTION.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "temperature",
+    "climate",
+    "weather",
+    "cities",
+    "dataset",
+    "chelsa",
+    "climatology",
+    "geo",
+    "relocation",
+    "monthly-temperature"
+  ],
+  "homepage": "https://georank.place/temperature-map",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stoffis-git/world-temperature-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stoffis-git/world-temperature-data/issues"
+  },
+  "license": "CC-BY-4.0",
+  "author": "GeoRank.place (https://georank.place)"
+}

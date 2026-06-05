@@ -1,0 +1,13 @@
+node_modules/
+pydist/
+*.tgz
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+*.whl
+.venv/
+.pytest_cache/

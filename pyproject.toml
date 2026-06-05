@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "world-temperature-data"
+version = "0.1.0"
+description = "Monthly mean air temperature for 270 cities worldwide (CC-BY-4.0). 12 monthly normals + annual mean, derived from CHELSA v2.1 (1981-2010)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "CC-BY-4.0" }
+authors = [{ name = "GeoRank.place" }]
+keywords = ["temperature", "climate", "weather", "cities", "dataset", "chelsa", "climatology", "geo", "relocation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Atmospheric Science",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.urls]
+Homepage = "https://georank.place/temperature-map"
+Documentation = "https://georank.place/temperature-map"
+Repository = "https://github.com/stoffis-git/world-temperature-data"
+Issues = "https://github.com/stoffis-git/world-temperature-data/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["world_temperature_data"]
+
+[tool.hatch.build.targets.sdist]
+include = ["world_temperature_data", "tests", "README.md", "ATTRIBUTION.md", "LICENSE"]
